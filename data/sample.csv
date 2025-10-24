@@ -1,0 +1,16 @@
+name.firstName,name.lastName,age,address.line1,address.line2,address.city,address.state,gender
+Rohit,Prasad,35,A-563 Rakshak Society,New Pune Road,Pune,Maharashtra,male
+Priya,Sharma,28,B-101 Green Valley,MG Road,Bangalore,Karnataka,female
+Amit,Kumar,45,C-204 Lake View,Anna Salai,Chennai,Tamil Nadu,male
+Sneha,Patel,19,D-78 Shanti Nagar,SG Highway,Ahmedabad,Gujarat,female
+Rahul,Verma,52,E-456 Rose Garden,Park Street,Kolkata,West Bengal,male
+Anjali,Singh,33,F-789 Palm Heights,FC Road,,Maharashtra,female
+Vikram,Reddy,61,G-234 Ocean View,Banjara Hills,Hyderabad,Telangana,male
+Neha,Joshi,25,H-567 Sunrise Apartments,Linking Road,Mumbai,Maharashtra,female
+Karan,Mehta,41,I-890 Valley View,Satellite,Ahmedabad,Gujarat,male
+Pooja,Nair,37,J-123 Hill Top,MG Road,Kochi,Kerala,female
+Sanjay,Gupta,55,K-456 Garden Estate,Connaught Place,Delhi,Delhi,male
+Divya,Iyer,22,L-789 River Side,T Nagar,Chennai,Tamil Nadu,female
+Arjun,Das,48,M-234 Mountain View,Salt Lake,Kolkata,West Bengal,male
+Kavya,Rao,31,N-567 Beach Front,Koramangala,Bangalore,Karnataka,female
+Ravi,Mishra,58,O-890 Sunset Villa,Civil Lines,Jaipur,Rajasthan,male
